@@ -6,13 +6,14 @@ export function head() {
   return seo({
     title: 'Angel Investing — Jovi De Croock',
     description:
-      'Backing founders at pre-seed and seed, with a focus on AI, developer tools, infrastructure, and open source. Angel investing by Jovi De Croock.',
+      'Backing founders at pre-seed and seed, with a focus on AI, developer tools, infrastructure, open source, and forward-deployed engineering. Angel investing by Jovi De Croock.',
     url: '/investing',
     keywords: [
       'angel investing',
       'AI',
       'developer tools',
       'open source',
+      'forward-deployed engineering',
       'pre-seed',
       'seed',
     ],
@@ -39,6 +40,11 @@ const FOCUS = [
     title: 'Open source',
     description:
       'Products that earn trust by working in the open. I care about the relationship between a project, its contributors, and the business built around it.',
+  },
+  {
+    title: 'Forward-deployed engineering',
+    description:
+      'I expect forward-deployed engineers to be very common in 2027. I’m interested in the tools that let one engineer support many customers: deployment harnesses, customer sandboxes, typed integration layers, evals, and guardrails. I also back FDE-led AI startups that reach real revenue early and have a clear path to turn custom deployments into software margins.',
   },
 ]
 
@@ -100,7 +106,9 @@ export default function Investing() {
         <h2 id="support-heading">An engineer in your corner.</h2>
         <p>
           I like getting into the details. Beyond capital, these are the
-          conversations I’m most useful in.
+          conversations I’m most useful in. Alongside a check, I can also jump
+          in for focused, hands-on help getting early design partners into
+          production.
         </p>
         <div class={styles.supportGrid}>
           <div>
@@ -129,6 +137,21 @@ export default function Investing() {
             <p>
               Working through a hard decision together, with honest feedback and
               a bias towards finding the next useful step.
+            </p>
+          </div>
+          <div>
+            <h3>Hands-on with the first customers</h3>
+            <p>
+              Wiring early integrations, tightening SDKs and developer
+              experience, and setting up typed contracts so the first design
+              partners can run in production.
+            </p>
+          </div>
+          <div>
+            <h3>From one-offs to product</h3>
+            <p>
+              Putting evals and guardrails in place, and helping turn repeated
+              customer work back into reusable product primitives.
             </p>
           </div>
         </div>
